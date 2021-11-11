@@ -12,6 +12,13 @@ This is where the major issue is revealed to the player. The space-time rift has
 #### Gameplay
 This area includes a few more Grunts. This also introduces portals and movement between the past and present timelines, which will occur a few times throughout the level.
 
+<details>
+        <summary>Returning to the Laboratory</summary>
+Narrative: After navigating through the level and completing the Underground area, players will return to the present day and have to seal the rift once and for all. It is discovered that the rift was opened by a researcher in the bunker, hoping to continue the experiments conducted in the past and succeed in becoming the next evolution of humanity. However, he has failed and become a twisted monster with no mind of his own. The player must destroy him, the remaining infected enemies, and save the bunker.
+
+Gameplay: The player is returned to the original Laboratory area, which now has Zombies, Enforcers, and a Vore. They must survive and destroy the enemies, then destroy the device that was used to open the rift. After completing this, the player has won.
+</details>
+
 ## The Store
 #### Narrative
 The player finds that they've been dropped into a small store that appears to be abandoned. The textures used for these sections of the level quickly point out that this is not the futuristic bunker they live in, but the past. While exploring this area, the player will find a hidden passage behind a bookshelf that leads to a speakeasy underground.
@@ -42,6 +49,9 @@ This area forces the player to backtrack slightly in order to achieve their goal
 
 ## The Underground
 #### Narrative
-
+Transported once again to the past after sealing the bunker, the player is placed in twisting tunnels beneath the speakeasy that connect to the underground subway system. As they navigate the area, they find a larger room with some laboratory equipment and discover that the infection that is tearing apart this past world was created in an attempt to push humanity to the next stage of evolution. The player must survive against the infected hordes and make it back to the present to put a stop to this madness.
 
 #### Gameplay
+The underground tunnels leading up to the main room will feature moving subway trains that will kill the player if they're hit. Players will have to avoid these environmental hazards while fighting only a few Zombies on the way to the main room. After reaching the room where the experiments were taking place, players will face off against a large number of Zombies as well as a Vore. They will then need to trigger a control panel to open the rift and return to the present.
+
+_Return to the Laboratory section and see how the level concludes._
