@@ -17,10 +17,10 @@ This is where the major issue is revealed to the player. The space-time rift has
 This area includes a few more Grunts. This also introduces portals and movement between the past and present timelines, which will occur a few times throughout the level.
 
 <details>
-        <summary>Returning to the Laboratory</summary>
-Narrative: After navigating through the level and completing the Underground area, players will return to the present day and have to seal the rift once and for all. It is discovered that the rift was opened by a researcher in the bunker, hoping to continue the experiments conducted in the past and succeed in becoming the next evolution of humanity. However, he has failed and become a twisted monster with no mind of his own. The player must destroy him, the remaining infected enemies, and save the bunker.
+        <p><summary><strong><i>Returning to the Laboratory</i></strong></summary></p>
+<p><b>Narrative:</b> After navigating through the level and completing the Underground area, players will return to the present day and have to seal the rift once and for all. It is discovered that the rift was opened by a researcher in the bunker, hoping to continue the experiments conducted in the past and succeed in becoming the next evolution of humanity. However, he has failed and become a twisted monster with no mind of his own. The player must destroy him, the remaining infected enemies, and save the bunker.</p>
 
-Gameplay: The player is returned to the original Laboratory area, which now has Zombies, Enforcers, and a Vore. They must survive and destroy the enemies, then destroy the device that was used to open the rift. After completing this, the player has won.
+<p><b>Gameplay:</b> The player is returned to the original Laboratory area, which now has Zombies, Enforcers, and a Vore. They must survive and destroy the enemies, then destroy the device that was used to open the rift. After completing this, the player has won.</p>
 </details>
 
 ## The Store
