@@ -1,26 +1,47 @@
 ## The Living Quarters
 #### Narrative
 This area is the beginning of the level and helps to set the scene. The player is introduced to the bunker that humanity has taken shelter in, including the barracks where they sleep and the dining hall. The dining hall has been wrecked and red lights are flashing throughout the bunker, indicating that something bad has happened.
+
 #### Gameplay
 This area will introduce players to using buttons to open doors, which will be important later on as the bunker goes into full lockdown mode. There will also be a Grunt (or two) that players must fight as they move forward, introducing them to combat.
 
 ## The Laboratory
 #### Narrative
-This is where the space-time rift is. This area is also revisited near the end of the level to close the rift.
+This is where the major issue is revealed to the player. The space-time rift has been opened in the Laboratory, and all of the other inhabitants of the bunker have lost their minds. After fighting the enemies in this area, they are sucked into the rift and sent to the past. The Laboratory area is also revisited near the end of the level to close the rift.
 
 #### Gameplay
-Introduction to portals. A few more enemies, including the first Zombie.
+This area includes a few more Grunts. This also introduces portals and movement between the past and present timelines, which will occur a few times throughout the level.
+
+## The Store
+#### Narrative
+The player finds that they've been dropped into a small store that appears to be abandoned. The textures used for these sections of the level quickly point out that this is not the futuristic bunker they live in, but the past. While exploring this area, the player will find a hidden passage behind a bookshelf that leads to a speakeasy underground.
+
+#### Gameplay
+A few Rottweilers run out of the back office and attack the player when they arrive here. The enemies coming from that room should hopefully also encourage the player to explore that area specific. The player will need to scour the office to find a hidden button that reveals the passage behind the bookshelf.
 
 ## The Speakeasy
 #### Narrative
-Introduction to the past setting. Starts in a oriental-themed store; in the back office there's a tunnel hidden behind a bookcase that leads to a speakeasy.
+After heading down into the speakeasy, the player will encounter enemies that will not die and they will need to explore the area to find a permanent solution. As they move forward their way is blocked by a locked door heading further underground; they must return to the store they were just in to find the key in a hidden safe if they did not already find it.
 
 #### Gameplay
-A few Rottweilers run out and attack the player when they arrive here. A few Zombies in the main speakeasy area.
+In the speakeasy, the player will first encounter a couple Zombies, which they cannot permanently kill yet. As they explore while repeatedly killing the resurrected Zombies, they will find an explosive weapon in the storeroom behind the bar. There will also be a secret area that provides a Quad Damage so they can save their explosive ammo. The player will need to locate a key to unlock a door that allows them to move further underground.
 
 ## The Armory
 #### Narrative
-Player is teleported back to the present after clearing the speakeasy. They use the opportunity to get better gear from the armory.
+After unlocking the door in the past and moving forward, they suddenly find themselves teleported back to the present. Smaller rifts have opened up due to the instability caused by the main rift. The player is near the bunker's armory, so they head there to arm themselves. While stocking up on ammunition, weapons, and armor, the player fights against all of the enemies they've encounter so far. They decided their best bet may be to make their way to the hangar and try to escape.
 
 #### Gameplay
-Better weapons, armor. A combination of all 3 enemy types shown so far.
+Here the player will fight a mixture of Grunts, Rottweilers, and Zombies. They will also find armor for the first time and be given the lightning gun, as well as being able to stock up on ammo for their existing weapons.
+
+## The Hangar
+#### Narrative
+As the player nears the hangar, they find that it's been overrun by enemies. In order to keep this disaster contained, the player decides to try to close the hangar doors. However, their is some kind of electrical issue with the controls in the hangar, so the player must backtrack to the hallway between the armory and the hangar to find a small maintenance room. After restoring power to the hangar control room they continue to fight through enemies, finally locating the control panels to trigger the doors to close, confining the infected creatures to the bunker.
+
+#### Gameplay
+This area forces the player to backtrack slightly in order to achieve their goals. There are several interactive elements here, such as triggering the power to turn back on from the maintenance room, and then needing to locate two separate triggers to close the hangar doors. This area will feature several Grunts and Zombies, and maybe an Enforcer or two to act as beefier enemies.
+
+## The Underground
+#### Narrative
+
+
+#### Gameplay
