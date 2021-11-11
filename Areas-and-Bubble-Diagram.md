@@ -3,7 +3,7 @@
 This area is the beginning of the level and helps to set the scene. The player is introduced to the bunker that humanity has taken shelter in, including the barracks where they sleep and the dining hall. The dining hall has been wrecked and red lights are flashing throughout the bunker, indicating that something bad has happened.
 
 #### Gameplay
-This area will introduce players to using buttons to open doors, which will be important later on as the bunker goes into full lockdown mode. There will also be a Grunt (or two) that players must fight as they move forward, introducing them to combat.
+This area will introduce players to using buttons to open doors, which will be important later on as the bunker goes into full lockdown mode. There will also be a Grunt (or two) that players must fight once they get to the dining hall, introducing them to combat. The room housing the barracks and the hallways between there and the dining hall will be free of enemies to give the player a chance to learn the controls.
 
 ## The Laboratory
 #### Narrative
