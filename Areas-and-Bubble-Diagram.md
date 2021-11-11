@@ -1,6 +1,10 @@
+Once I had decided upon the theme of my map, I began fleshing out each area that the player will travel through. The narrative of the level will be conveyed through each area's atmosphere and gameplay will evolve as the player progresses. I also created a bubble diagram to depict the flow between the different areas:
+
+<img src="https://github.com/charliesoko/projectmidnight/blob/7d175205c62ad094f557afc04ab401e3a2403532/Diagrams%20and%20Charts/SP%20Map%20Bubble%20Diagram.png" width="500" height="375">
+
 ## The Living Quarters
 #### Narrative
-This area is the beginning of the level and helps to set the scene. The player is introduced to the bunker that humanity has taken shelter in, including the barracks where they sleep and the dining hall. The dining hall has been wrecked and red lights are flashing throughout the bunker, indicating that something bad has happened.
+This area is the beginning of the level and helps to set the scene. The player is introduced to the bunker that humanity has taken shelter in, including the barracks where they sleep and the dining hall. The dining hall has been wrecked and red lights are flashing throughout the bunker, indicating that they are currently in a state of emergency.
 
 #### Gameplay
 This area will introduce players to using buttons to open doors, which will be important later on as the bunker goes into full lockdown mode. There will also be a Grunt (or two) that players must fight once they get to the dining hall, introducing them to combat. The room housing the barracks and the hallways between there and the dining hall will be free of enemies to give the player a chance to learn the controls.
