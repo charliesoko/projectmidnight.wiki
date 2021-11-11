@@ -1,4 +1,4 @@
-Once I had decided upon the theme of my map, I began fleshing out each area that the player will travel through. The narrative of the level will be conveyed through each area's atmosphere and gameplay will evolve as the player progresses. I also created a bubble diagram to depict the flow between the different areas:
+Once I had decided upon the theme of my map, I began fleshing out each area that the player will travel through. The narrative of the level will be conveyed through each area's atmosphere and gameplay, and will evolve as the player progresses. I also created a bubble diagram to depict the flow between the different areas:
 
 <img src="https://github.com/charliesoko/projectmidnight/blob/7d175205c62ad094f557afc04ab401e3a2403532/Diagrams%20and%20Charts/SP%20Map%20Bubble%20Diagram.png" width="500" height="375">
 
