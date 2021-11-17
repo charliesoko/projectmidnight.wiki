@@ -1,3 +1,3 @@
-This is a work-in-progress single player Quake map, codename Project Midnight.
+This is a work-in-progress single player Quake map, code-named Project Midnight.
 
 _In the distant future, the remnants of humanity live out their days within bunkers underground after a dangerous virus ravaged the Earth. Upon waking one day, a soldier finds that a rift in space-time has been torn open within their subterranean haven, threatening the safety of everyone within. Travel between the present and the past as you try to close this rift and discover the secrets of what really caused humanity's downfall._
