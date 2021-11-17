@@ -28,7 +28,7 @@ This area includes a few more Grunts. This also introduces portals and movement 
 The player finds that they've been dropped into a small store that appears to be abandoned. The textures used for these sections of the level quickly point out that this is not the futuristic bunker they live in, but the past. While exploring this area, the player will find a hidden passage behind a bookshelf that leads to a speakeasy underground.
 
 #### Gameplay
-A few Rottweilers run out of the back office and attack the player when they arrive here. The enemies coming from that room should hopefully also encourage the player to explore that area specific. The player will need to scour the office to find a hidden button that reveals the passage behind the bookshelf.
+A few Rottweilers run out of the back office and attack the player when they arrive here. The enemies coming from that room should hopefully also encourage the player to explore that area specifically. The player will need to scour the office to find a hidden button that reveals the passage behind the bookshelf.
 
 ## The Speakeasy
 #### Narrative
