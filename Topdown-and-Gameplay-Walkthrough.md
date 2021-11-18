@@ -2,7 +2,7 @@
 ### Topdown Layout
 <img src="https://github.com/charliesoko/projectmidnight/blob/ee177ac5a602ae2b88a7c17722628bf516022116/Diagrams%20and%20Charts/Speakeasy_Topdown.gif" width="725" height="500">
 
-### Gameplay walkthrough
+### Gameplay Walkthrough
 1. The player will descend the stairs into the area and encounter the level's first Zombie directly in their way. The player does not yet have a means of permanently killing them, so they will incapacitate them and move further into the main room.
 2. As they move further into the room, one more Zombie will be present behind the bar, next to an explosive container. The container will actually block the Zombie from moving out from behind the bar, and they will both be blocking the player from moving into the kitchen. The player can shoot the container to gib the Zombie, teaching them that explosive damage will permanently kill them.
 3. The player can then move into the kitchen behind the bar and will immediately be facing 2 Rottweilers in close quarters. They will be running from the back of the kitchen, where there is an open door.
