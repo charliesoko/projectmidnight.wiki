@@ -1,6 +1,16 @@
+## The Living Quarters
+### Topdown Layout
+<img src="https://github.com/charliesoko/projectmidnight/blob/fbc795278366b74e2f0013f015a678895c158322/Diagrams%20and%20Charts/LivingQuarters_Topdown.gif" width="750" height="500">
+
+### Gameplay Walkthrough
+1. The player wakes up in the barracks. There are no enemies in this area, but if they shoot the wall at the very back of the room it'll open up and reveal some body armor. This small area provides a safe space so they can become familiar with the controls.
+2. After exiting the barracks, the player should head down the hall toward a blinking red light above a stairwell. The stairs are blocked by some rubble, so the player must backtrack slightly to activate the elevator and descend to the lower level.
+3. Once the player has reached the floor below, they'll exit into the dining hall and immediately see a Grunt. Tables are tossed about in the hall, creating cover, and another Grunt is found further into the room.
+4. After defeating the Grunts, the player will need to locate a button in the back of the room that opens the main entrance to the dining hall. This will allow the player to leave the area and move on.
+
 ## The Speakeasy
 ### Topdown Layout
-<img src="https://github.com/charliesoko/projectmidnight/blob/ee177ac5a602ae2b88a7c17722628bf516022116/Diagrams%20and%20Charts/Speakeasy_Topdown.gif" width="725" height="500">
+<img src="https://github.com/charliesoko/projectmidnight/blob/ee177ac5a602ae2b88a7c17722628bf516022116/Diagrams%20and%20Charts/Speakeasy_Topdown.gif" width="750" height="515">
 
 ### Gameplay Walkthrough
 1. The player will descend the stairs into the area and encounter the level's first Zombie directly in their way. The player does not yet have a means of permanently killing them, so they will incapacitate them and move further into the main room.
