@@ -7,4 +7,4 @@ One of the most basic, but most important, parts of designing a level is underst
 * The distance of a _difficult_ jump forward
 * The height and width of standard cover
 * The height of the steps up a staircase
-* The angle/incline of ramps
+* The steepest angle/incline that should be used for ramps
