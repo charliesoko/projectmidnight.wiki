@@ -8,12 +8,12 @@ One of the most basic, but most important, parts of designing a level is underst
 * **The height of the steps up a staircase:** a step up of 8 units feels smooth, but the stairs are too flat - 12 units is also fairly smooth and provides a steeper staircase.
 * **The steepest angle/incline that should be used for ramps:** I found that a ramp that is 128 units long and 64 units high at its peak provides enough of an incline without seeming too steep. This map also won't feature many, if any, ramps.
 
-INSERT IMAGE OF TESTING AREA HERE
+<img src="https://github.com/charliesoko/projectmidnight/blob/963064a1db72a921fda029c53237005ca501e20e/Diagrams%20and%20Charts/Metrics_Testing.png" width="800" height="450">
 
 * **The height and width of standard full cover:** 64 units (but objects used for cover will vary in dimensions)
 * **Cover height variations:** 40 units can be shot _and_ jumped over; 72 units can be seen and shot over if jumping, but not jumped/shot over from the ground
 
-INSERT IMAGE OF COVER HERE
+<img src="https://github.com/charliesoko/projectmidnight/blob/963064a1db72a921fda029c53237005ca501e20e/Diagrams%20and%20Charts/Metrics_Cover.png" width="800" height="450">
 
 In addition to measuring how players will naturally be moving around the level, I needed to make sure I had an understanding of how to scale the rooms and hallways. The following metrics are what I settled on:
 * **Width of a standard hallway:** 256 units in the sections that take place in the bunker, 128 units in the sections that take place in the past
@@ -26,11 +26,13 @@ In addition to measuring how players will naturally be moving around the level, 
 * **Dimensions of a large room:** 1088x704 units long/wide, 320 units high
 * **Dimensions of a small room:** 448x448 units long/wide, 192 units high
 
+<img src="https://github.com/charliesoko/projectmidnight/blob/963064a1db72a921fda029c53237005ca501e20e/Diagrams%20and%20Charts/Small_Room.png" width="800" height="450">
+
 ## Enemy Tests
 In order to make sure combat interactions throughout my level make sense and create an enjoyable experience, I did some testing with the different enemy units I'll be using.
 
 ### Zombies
 One key thing that I learned while testing with Zombies is that they struggle to aim their projectiles if the player is on lower ground than them. The Zombie's projectile moves in an arc, so if the player is too close while the Zombie is on a higher platform, the projectile will fly right over their head.
 
-ZOMBIE PLATFORM IMAGE
+<img src="https://github.com/charliesoko/projectmidnight/blob/963064a1db72a921fda029c53237005ca501e20e/Diagrams%20and%20Charts/Zombie_Platform.png" width="800" height="450">
 
